@@ -85,8 +85,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/libgme/game-music-emu/releases/download/0.6.5/libgme-0.6.5-src.tar.gz
-        sha256: a133f19278222136ba0d8c27b64a07987ba05fec9d2e6d293ccd8cabdd97ddbb
+        url: https://github.com/libgme/game-music-emu/releases/download/0.6.6/libgme-0.6.6-src.tar.gz
+        sha256: e24407e28b0f9cff49fe725c9b5f71c0d6afd85176e907a3413188dc8dc142b7
         x-checker-data:
           type: json
           url: https://api.github.com/repos/libgme/game-music-emu/releases/latest
@@ -126,6 +126,7 @@ modules:
         url: https://qmmp.ylsoftware.com/files/qmmp/2.4/qmmp-2.4.3.tar.bz2
         sha256: 4a50fe5df4704484e2855a39fe33f602e175e707d359bd92ca8a54008f2ecc25
         x-checker-data:
+          is-main-source: true
           type: anitya
           project-id: 4129
           stable-only: true
